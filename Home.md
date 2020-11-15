@@ -28,7 +28,7 @@ This collection of resources offers information for learning the Microsoft Windo
 https://www.thetraininglady.com/
 
 ## Microsoft Teams
-(A video conferencing tool hosting real-time video and text conversations with multi participants)
+(A video conferencing tool hosting real-time video and text conversations with multiple participants)
 
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Living in the era of a 100 year pandemic, the availability of video conferencing has supported necessary face-to-face interaction for work productivity.  For an overview of the Microsoft Teams features, check out this article: https://www.chorus.co/resources/news/microsoft-teams-a-beginners-guide-to-teams-in-office-365
 
