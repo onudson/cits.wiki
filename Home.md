@@ -12,7 +12,7 @@ This collection of resources offers information for learning the Microsoft Windo
 
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) When prepared to dive in and explore the interface, try following along with the interface layout and design information presented here: https://www.russharvey.bc.ca/resources/windowsbasics.html
 
-![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png)![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) If you are familiar with the Windows 10 Operating System and are interested in learning new tips to elevate your skill set, try browsing these articles:
+![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png)![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) If you are familiar with the Windows 10 OS and are interested in learning new tips to elevate your skill set, try browsing these articles:
  * Quickly create new calendar events or take screen shots with a few clicks/key strokes: https://www.dummies.com/computers/operating-systems/windows-10/windows-10-for-seniors-for-dummies-cheat-sheet/ 
  * Learn a few of the many available keyboard shortcuts: https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
  
