@@ -6,7 +6,7 @@ This collection of resources offers information for learning the Microsoft Windo
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png)![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Those with experience will find valuable nuggets to expand your skills and utilize more available software features.       
 
 ## Microsoft Windows
-(A common operating system, or user interface, found in an office environment)
+(A common computer operating system, or user interface, found in an office environment)
 
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Are you first learning the Microsoft Windows operating system (OS)?  This introductory resource covers the history of the OS and its basic terminology: https://www.educba.com/introduction-to-windows/
 
