@@ -10,7 +10,7 @@ This collection of resources offers information for learning the Microsoft Windo
 
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Are you first learning the Microsoft Windows operating system (OS)?  This introductory resource covers the history of the OS and its basic terminology: https://www.educba.com/introduction-to-windows/
 
-![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) When you are prepared to dive in and explore the interface, try following along with the interface layout and design information presented here: https://www.russharvey.bc.ca/resources/windowsbasics.html
+![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) When prepared to dive in and explore the interface, try following along with the interface layout and design information presented here: https://www.russharvey.bc.ca/resources/windowsbasics.html
 
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png)![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) If you are familiar with the Windows 10 Operating System and are interested in learning new tips to elevate your skill set, try browsing these articles:
  * Quickly create new calendar events or take screen shots with a few clicks/key strokes: https://www.dummies.com/computers/operating-systems/windows-10/windows-10-for-seniors-for-dummies-cheat-sheet/ 
