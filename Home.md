@@ -3,7 +3,7 @@ This collection of resources offers information for learning the Microsoft Windo
 
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Those of you beginning your journey learning these tools will find links to introductory materials and terminology.  
 
-![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png)![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Those with experience will find valuable nuggets to expand your skills and utilize more of the available software features.       
+![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png)![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Those with experience will find valuable nuggets to expand your skills and utilize more available software features.       
 
 ## Microsoft Windows
 (A common operating system, or user interface, found in a office environment)
