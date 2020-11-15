@@ -1,5 +1,5 @@
 # Resources for learning Microsoft Windows, Office, and Teams
-This collection of resources offers information for the Microsoft Windows operating system, Microsoft Office productivity tools, and Microsoft Teams collaboration tool. 
+This collection of resources offers information for learning the Microsoft Windows operating system, Microsoft Office productivity tools, and Microsoft Teams collaboration tool. 
 
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Those of you beginning your journey learning these tools will find links to introductory layouts and terminology coverage.  
 
