@@ -7,6 +7,7 @@ This collection of resources offers information for the Microsoft Windows operat
 
 ## Microsoft Window
 (A common operating system, or user interface, found in a office environment)
+
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Are you first learning the Microsoft Windows operating system (OS)?  This introductory resource covers the history of the OS and its basic terminology: https://www.educba.com/introduction-to-windows/
 
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) When you are prepared to dive in and explore the interface, try following along with the interface layout and design information presented here: https://www.russharvey.bc.ca/resources/windowsbasics.html
@@ -29,7 +30,7 @@ https://www.thetraininglady.com/
 ## Microsoft Teams
 (A video conferencing tool hosting real-time video and text conversations with multi participants)
 
-Living in the era of a 100 year pandemic, the availability of video conferencing has supported necessary face-to-face interaction for work productivity.  ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) For an overview of the Microsoft Teams features, check out this article: https://www.chorus.co/resources/news/microsoft-teams-a-beginners-guide-to-teams-in-office-365
+![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) Living in the era of a 100 year pandemic, the availability of video conferencing has supported necessary face-to-face interaction for work productivity.  For an overview of the Microsoft Teams features, check out this article: https://www.chorus.co/resources/news/microsoft-teams-a-beginners-guide-to-teams-in-office-365
 
 ![](https://github.com/onudson/cits/blob/main/clip-art-star-small.png) To get started using the Microsoft Team collaboration software, browse the videos available here: https://support.microsoft.com/en-us/office/microsoft-teams-video-training-4f108e54-240b-4351-8084-b1089f0d21d7 
 
